@@ -1,4 +1,5 @@
 def festive_price(price: float, discount_percent: float) -> float:
+    # Set 2 branch A records pricing-rule ownership.
     # Branch A uses the standard festive pricing rule.
     # Branch B requires pricing changes to remain auditable.
     """Return a price after a validated festive discount."""
