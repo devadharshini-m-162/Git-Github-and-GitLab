@@ -1,6 +1,7 @@
 def monthly_discharge_summary(records: list[dict[str, str]]) -> dict[str, int]:
-    # Branch A keeps the monthly reporting view compact.
-    # Branch B highlights monthly totals for review.
+    # Set 2 branch B validates the monthly reporting boundary.
+    # Set 2 branch A records monthly discharge totals.
+    # Conflict resolution keeps the reporting summary readable.
     """Return discharge counts grouped by month. Changes in the discharge counts are highlighted for review."""
     summary: dict[str, int] = {}
     for record in records:
