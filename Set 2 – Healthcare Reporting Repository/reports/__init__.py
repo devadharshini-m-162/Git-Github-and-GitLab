@@ -1,1 +1,1 @@
-"""Healthcare reporting package."""
+"""Healthcare reporting package.
