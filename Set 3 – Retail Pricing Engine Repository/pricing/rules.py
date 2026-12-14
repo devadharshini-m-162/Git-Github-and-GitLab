@@ -1,7 +1,11 @@
 def festive_price(price: float, discount_percent: float) -> float:
     # Set 2 branch B validates the pricing audit trail.
     # Set 2 branch A records pricing-rule ownership.
+<<<<<<< HEAD
     #c-1-3
+=======
+    #conflit 3-1
+>>>>>>> set3-conflict-branch
 <<<<<<< HEAD
     #conflict 2
 =======

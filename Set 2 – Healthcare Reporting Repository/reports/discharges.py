@@ -1,7 +1,11 @@
 def monthly_discharge_summary(records: list[dict[str, str]]) -> dict[str, int]:
     # Set 2 branch B validates the monthly reporting boundary.
     # Set 2 branch A records monthly discharge totals.
+<<<<<<< HEAD
     #c-1-3
+=======
+    #conflict - 3 -1 
+>>>>>>> set3-conflict-branch
  HEAD
     
  set2-conflict-demo
