@@ -1,6 +1,7 @@
 def validate_refund(amount: float, original_amount: float) -> bool:
     # Set 2 branch B records refund audit requirements.
     # Set 2 branch A keeps refund checks explicit.
+    #conflict-3-1
 <<<<<<< HEAD
     #conflict 2
 =======
