@@ -41,6 +41,12 @@ Changes are reviewed through GitLab Merge Requests before merging. Check history
 git log --oneline --graph --all
 ```
 
+## GitLab Repository Link
+
+```bash
+https://gitlab.com/private_group1193951/git-exercises/
+```
+
 ## Evidence
 
 Screenshots and notes are stored inside the relevant set folder. They cover branches, commits, merge requests, reviews, conflicts, stash operations, reflog recovery, tags, revert, cherry-pick, and bisect output.
